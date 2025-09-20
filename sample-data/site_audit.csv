@@ -1,0 +1,6 @@
+﻿Issue,Affected,Severity,Recommendation
+Missing/duplicate title tags,120,medium,"Unika titlar för alla sidor, inkl. produkt- & bloggsidor."
+Pagespeed problems (large images/CSS),85,high,"Komprimera bilder, lazy load, optimera CSS/JS."
+Broken internal links,42,high,Rensa upp interna länkar som pekar till 404/redirects.
+Orphan pages,20,medium,Länka in orphan pages från nav/blogg.
+Canonical to redirects/4xx,15,high,Sätt korrekta självpekande canonicals.
